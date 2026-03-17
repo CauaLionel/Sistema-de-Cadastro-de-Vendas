@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="vetor.css">
+    <title>Sistema de Cadastro de Vendas</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Sistema de Cadastro de Vendas</h1>
+
+        <div class="form-group">
+            <label for="nomeVendedor">Nome do vendedor:</label>
+            <input type="text" id="nomeVendedor" placeholder="Digite o nome do vendedor">
+        </div>
+
+        <div class="form-group">
+            <label for="valorVenda">Valor da venda:</label>
+            <input type="number" id="valorVenda" placeholder="Digite o valor da venda" step="0.01">
+        </div>
+
+        <div class="button-group">
+            <button class="btn-adicionar" onclick="cadastrarVenda()">Cadastrar</button>
+            <button class="btn-limpar" onclick="limparCampos()">Limpar</button>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-remover" onclick="removerUltimo()">Remover Último</button>
+            <button class="btn-limpar" onclick="limparTudo()">Limpar Tudo</button>
+        </div>
+
+        <div class="tabela-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome do Vendedor</th>
+                        <th>Valor da Venda</th>
+                        <th>Desconto</th>
+                        <th>Valor com Desconto</th>
+                        <th>Data de Cadastro</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela">
+                    <tr>
+                        <td colspan="7" class="vazio">Nenhuma venda cadastrada</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="info" id="info">
+            Total de vendas: 0
+        </div>
+    </div>
+
+    <script src="vetor.js"></script>
+</body>
+</html>
